@@ -1,0 +1,8 @@
+# package.json "files" is the source of truth for what ships. This only trims
+# native build artifacts that may exist locally at pack time.
+android/build/
+android/.cxx/
+ios/build/
+
+.DS_Store
+*.log

@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoAudioWaveformModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.audiowaveform.ExpoAudioWaveformModule"]
+  }
+}

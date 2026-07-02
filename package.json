@@ -1,0 +1,58 @@
+{
+  "name": "expo-audio-waveform",
+  "version": "0.1.0",
+  "description": "Offline audio waveform (peak amplitude) extraction for Expo & React Native. Decodes local or remote audio files natively — no playback — into a normalized 0..1 peak array for drawing waveforms.",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc",
+    "clean": "rimraf build",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "expo",
+    "expo-module",
+    "react-native",
+    "audio",
+    "waveform",
+    "amplitude",
+    "peaks",
+    "pcm",
+    "visualization",
+    "ios",
+    "android"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yemirhan/expo-audio-waveform.git"
+  },
+  "author": "Yusuf Emirhan Şahin <syusufemirhan@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/yemirhan/expo-audio-waveform#readme",
+  "bugs": {
+    "url": "https://github.com/yemirhan/expo-audio-waveform/issues"
+  },
+  "files": [
+    "build",
+    "src",
+    "android",
+    "ios",
+    "expo-module.config.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "expo": "~54.0.0",
+    "expo-modules-core": "~3.0.29",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.9.3"
+  }
+}

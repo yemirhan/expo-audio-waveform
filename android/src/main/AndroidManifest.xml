@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- Required only for decoding remote http(s) URIs. Merges harmlessly with a
+       consuming app that already declares it. -->
+  <uses-permission android:name="android.permission.INTERNET" />
+</manifest>

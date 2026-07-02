@@ -1,0 +1,29 @@
+# Build output
+build/
+
+# Dependencies
+node_modules/
+
+# Packed tarballs
+*.tgz
+
+# Native build artifacts
+android/build/
+android/.cxx/
+ios/build/
+*.xcworkspace
+Pods/
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.iml
